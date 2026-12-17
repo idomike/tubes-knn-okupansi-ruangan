@@ -8,12 +8,15 @@ Proyek Tugas Besar mata kuliah Kecerdasan Buatan / Pembelajaran Mesin.
 3. Rayhan Rhadisya Indirja (101032580025)
 
 ## Ringkasan Hasil Eksperimen
-- **Data Latih:** 8.143 baris | **Data Uji:** 2.665 baris
-- **Akurasi KNN (K=5) Tanpa Normalisasi:** 94.26%
-- **Nilai K Optimal (Setelah StandardScaler):** K = 15 (Akurasi: 93.81%, F1-Score Macro: 0.93)
+- **Data Training (80% awal `datatraining.txt`):** 6.514 baris
+- **Data Validasi (20% akhir `datatraining.txt`):** 1.629 baris
+- **Data Uji (`datatest2.txt`):** 9.752 baris
+- **Akurasi KNN (K=5) Tanpa Normalisasi:** 96.20%
+- **Nilai K Optimal (Validasi + StandardScaler):** K = 15 (Akurasi Val: 91.77%)
+- **Akurasi Final Data Uji (`datatest2.txt`):** 89.98% (F1-Score Macro: 0.86)
 
 ## Cara Menjalankan Program
 1. Clone repository:
-   ```bash
-   git clone [https://github.com/idomike/tubes-knn-okupansi-ruangan.git](https://github.com/username-kamu/tubes-knn-okupansi-ruangan.git)
-   cd tubes-knn-okupansi-ruangan
+```bash
+git clone [https://github.com/idomike/tubes-knn-okupansi-ruangan.git](https://github.com/idomike/tubes-knn-okupansi-ruangan.git)
+cd tubes-knn-okupansi-ruangan
